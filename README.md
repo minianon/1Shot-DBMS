@@ -1,15 +1,18 @@
-# DBMS Notes - Last Minute Revision :white_check_mark: 
+# Database Management Systems — One-Shot Revision
 
-Here we have last minute revision notes of DBMS. These questions will familiarize you with the most important DBMS concepts and help you ace your job interviews :raised_hands:
+Database fundamentals, ACID, normalization, keys, joins, locks and indexes.
 
----
-⭐ **Give a star to this repository and follow me for more of such content!**
----
+This free revision resource is intended for developers refreshing fundamentals and preparing for technical interviews. Use it as a starting point, then practise examples and consult authoritative documentation for details.
 
+## How to use this resource
+
+- Read the relevant sections in order, or use GitHub's outline to navigate.
+- Explain each concept in your own words and practise with examples.
+- Revisit the topics you find difficult before your next interview.
 
 ## Most Asked DBMS Interview Questions
 
-<img src="/assets/images/DBMS.png" width="600" height="200">
+<img src="./assets/images/DBMS.png" width="600" height="200">
 
 ### 1) What is DBMS?
 A DBMS is software that manages databases, providing an interface to store, retrieve, and manipulate data efficiently and securely.
@@ -61,7 +64,7 @@ E.g., COMMIT, ROLLBACK, and SAVEPOINT.
 
 ### 6) ACID properties in DBMS?
 
-<img src="/assets/images/ACID.png" width="600" height="200">
+<img src="./assets/images/ACID.png" width="600" height="200">
 
 ACID stands for Atomicity, Consistency, Isolation, and Durability in a DBMS these are those properties that ensure a safe and secure way of sharing data among multiple users.
 
@@ -86,7 +89,7 @@ ACID stands for Atomicity, Consistency, Isolation, and Durability in a DBMS thes
 
 ### 8) What is meant by Normalization and Denormalization?
 
-<img src="/assets/images/D&N.webp" width="600" height="200">
+<img src="./assets/images/D&N.webp" width="600" height="200">
 
 **Normalization** is a process of reducing redundancy by organizing the data into multiple tables. Normalization leads to better usage of disk spaces and makes it easier to maintain the integrity of the database.  
 
@@ -161,7 +164,7 @@ The SQL Join clause is used to combine records (rows) from two or more tables in
 
 There are four different types of JOINs in SQL:
 
-<img src="/assets/images/JOIN.png" width="600" height="200">
+<img src="./assets/images/JOIN.png" width="600" height="200">
 
 - **INNER JOIN**: Retrieves records that have matching values in both tables involved in the join. This is the widely used join for queries.
 - **LEFT OUTER JOIN**: Retrieves all the records/rows from the left and the matched records/rows from the right table.
@@ -191,32 +194,19 @@ A database index is a data structure that provides a quick lookup of data in a c
 - In SQL, a table can have a single clustered index whereas it can have multiple non-clustered indexes.
 
 
----
 
+## Related revision notes
 
-
-### Thanks for Reading 
-
-<img src="/assets/images/save.png" width="600" height="200">
-
----
-
-## Sponsor
-
-If you find this helpful, consider supporting me:
-
-
----
+[Operating Systems](https://github.com/minianon/1Shot-OS) · [Computer Networks](https://github.com/minianon/1Shot-CN) · [SQL](https://github.com/minianon/1Shot-SQL) · [Object-Oriented Programming](https://github.com/minianon/1Shot-OOPS)
 
 ## License
-- This project is licensed under the [MIT License](LICENSE).
 
----
+See [LICENSE](LICENSE).
 
-## Stay Connected!
+## About the maintainer
 
-Follow me for more 1-shot revisions and tips to crack jobs & internships like this! 
+I'm [Tushar Bhardwaj](https://minianon.in), known online as Mini Anon. I share developer resources, build products, and mentor developers.
 
-**Find me everywhere →** [link.minianon.in/tusharbhardwaj](https://link.minianon.in/tusharbhardwaj)
+[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
 
-If my work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon).
+[Learning resources and mentorship](https://topmate.io/tusharbhardwaj) · [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon)
